@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   cub3d.h                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: croy <croy@noreply42.invalid>              +#+  +:+       +#+        */
+/*   By: maplepy <croy@noreply42.invalid>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2023/08/16 15:01:34 by croy              #+#    #+#             */
-/*   Updated: 2023/09/21 12:48:07 by croy             ###   ########lyon.fr   */
+/*   Updated: 2023/09/21 15:06:40 by maplepy          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -34,6 +34,7 @@
 typedef struct s_data
 {
 	char	*file;
+	char	**split_file;
 }	t_data;
 
 typedef enum e_error_code {
