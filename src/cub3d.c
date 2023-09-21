@@ -6,17 +6,11 @@
 /*   By: croy <croy@noreply42.invalid>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2023/08/16 14:57:54 by croy              #+#    #+#             */
-/*   Updated: 2023/09/21 12:29:57 by croy             ###   ########lyon.fr   */
+/*   Updated: 2023/09/21 12:45:16 by croy             ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "cub3d.h"
-
-static void	free_data(t_data *data)
-{
-	free(data->file);
-	free(data);
-}
 
 int	main(int ac, char **av)
 {
