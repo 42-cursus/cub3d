@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   cub3d.c                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: croy <croy@noreply42.invalid>              +#+  +:+       +#+        */
+/*   By: lboulatr <lboulatr@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2023/08/16 14:57:54 by croy              #+#    #+#             */
-/*   Updated: 2023/09/21 12:45:16 by croy             ###   ########lyon.fr   */
+/*   Updated: 2023/10/23 10:40:54 by lboulatr         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,6 +25,8 @@ int	main(int ac, char **av)
 		return (print_error(E_MALLOC, "main"), EXIT_FAILURE);
 	if (map_parsing(data, av[1]))
 		exit_code = EXIT_FAILURE;
+	if (exec_manager(map) != EXIT_SUCCESS)
+		return (EXIT_FAILURE);
 	free_data(data);
 	return (exit_code);
 }
